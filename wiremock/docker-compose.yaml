@@ -3,7 +3,7 @@ name: wiremock
 services:
 
   wiremock:
-    image: wiremock/wiremock:3.13.2-alpine
+    image: wiremock/wiremock:3.13.3-1-alpine
     ports:
       - "127.0.0.1:1080:8080"
     command: ["--global-response-templating"]
